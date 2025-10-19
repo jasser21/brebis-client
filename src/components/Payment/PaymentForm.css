@@ -1,0 +1,324 @@
+/* Payment Form Styles */
+.payment-form-container {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-lg);
+}
+
+.payment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.payment-header h2 {
+    color: var(--primary-green);
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all var(--transition-base);
+}
+
+.close-btn:hover {
+    background: var(--light-gray);
+    color: var(--error);
+}
+
+/* Payment Summary */
+.payment-summary {
+    background: var(--light-gray);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.payment-summary h3 {
+    color: var(--primary-green);
+    font-size: 1.1rem;
+    margin: 0 0 var(--spacing-md);
+    border-bottom: 1px solid var(--gray);
+    padding-bottom: var(--spacing-sm);
+}
+
+.investment-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.brebis-info {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.brebis-thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    border: 2px solid var(--white);
+}
+
+.brebis-info h4 {
+    color: var(--primary-green);
+    font-size: 1.1rem;
+    margin: 0 0 var(--spacing-xs);
+}
+
+.brebis-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.price-breakdown {
+    background: var(--white);
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-md);
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.price-row:last-child {
+    border-bottom: none;
+}
+
+.price-row.total {
+    background: var(--primary-green-light);
+    margin: var(--spacing-sm) calc(-1 * var(--spacing-md)) calc(-1 * var(--spacing-md));
+    padding: var(--spacing-md);
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    font-size: 1.1rem;
+}
+
+.price-row span:first-child {
+    color: var(--text-light);
+}
+
+.price-row span:last-child {
+    color: var(--primary-green);
+    font-weight: 500;
+}
+
+/* Payment Form */
+.payment-form {
+    margin-bottom: var(--spacing-lg);
+}
+
+.card-element-container {
+    margin-bottom: var(--spacing-lg);
+}
+
+.card-element-container label {
+    display: block;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-element-container .StripeElement {
+    padding: var(--spacing-md);
+    border: 2px solid var(--gray);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    transition: border-color var(--transition-base);
+}
+
+.card-element-container .StripeElement:focus {
+    border-color: var(--primary-green);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(26, 77, 46, 0.1);
+}
+
+.card-element-container .StripeElement--invalid {
+    border-color: var(--error);
+}
+
+/* Payment Actions */
+.payment-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: flex-end;
+    margin-bottom: var(--spacing-lg);
+}
+
+.payment-actions .btn-secondary {
+    background: var(--light-gray);
+    color: var(--text-light);
+    border: 1px solid var(--gray);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    font-weight: 500;
+}
+
+.payment-actions .btn-secondary:hover {
+    background: var(--gray);
+    color: var(--text-dark);
+}
+
+.payment-actions .btn-primary {
+    background: var(--primary-green);
+    color: var(--white);
+    border: 1px solid var(--primary-green);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    font-weight: 600;
+    min-width: 140px;
+}
+
+.payment-actions .btn-primary:hover {
+    background: var(--primary-green-dark);
+    border-color: var(--primary-green-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.payment-actions .btn-primary:disabled,
+.payment-actions .btn-secondary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Payment Error */
+.payment-error {
+    background: #ffebee;
+    color: var(--error);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+    border: 1px solid var(--error);
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Payment Security */
+.payment-security {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.payment-security p {
+    margin: var(--spacing-xs) 0;
+}
+
+.payment-security p:first-child {
+    color: var(--primary-green);
+    font-weight: 600;
+}
+
+/* Payment Loading */
+.payment-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-xxl);
+    text-align: center;
+}
+
+.loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid var(--light-gray);
+    border-left: 4px solid var(--primary-green);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: var(--spacing-lg);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.payment-loading p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .payment-form-container {
+        margin: 20px;
+        padding: var(--spacing-md);
+    }
+
+    .brebis-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .payment-actions {
+        flex-direction: column-reverse;
+    }
+
+    .payment-actions .btn-primary,
+    .payment-actions .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .investment-details {
+        gap: var(--spacing-sm);
+    }
+
+    .brebis-thumbnail {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-header {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        text-align: center;
+    }
+
+    .payment-header h2 {
+        font-size: 1.25rem;
+    }
+
+    .price-row {
+        font-size: 0.9rem;
+    }
+
+    .payment-security {
+        font-size: 0.8rem;
+    }
+}

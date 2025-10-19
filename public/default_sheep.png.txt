@@ -1,0 +1,14 @@
+# Default Sheep Image Placeholder
+
+This file represents the default sheep image that should be placed in the public folder.
+
+In a real implementation, this would be a PNG/JPG image file.
+For now, this is a placeholder - you should replace this with an actual image file named 'default_sheep.png'
+
+Image should be:
+- Format: PNG or JPG
+- Size: Recommended 400x300 pixels
+- Content: A generic sheep image or placeholder
+- Filename: default_sheep.png
+
+The image will be accessible at: http://localhost:3000/default_sheep.png
